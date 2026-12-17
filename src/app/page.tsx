@@ -87,7 +87,7 @@ export default function Home() {
 
       <section className="contact-section shell" id="contact"><p className="eyebrow">HAVE SOMETHING INTERESTING IN MIND?</p><h2>Let's make<br/><em>something matter.</em></h2><a className="contact-link" href="mailto:hello@theflamproject.com">START A CONVERSATION <ArrowUpRight size={17}/></a></section>
 
-      <footer className="footer shell"><a className="wordmark" href="#top">SHIVAM SARKAR<span>®</span><small>THE FLAM PROJECT</small></a><div className="footer-social"><a href="https://www.instagram.com/theflamproject/" target="_blank" rel="noreferrer"><Instagram size={16}/> INSTAGRAM</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><Linkedin size={16}/> LINKEDIN</a><a href="https://github.com/" target="_blank" rel="noreferrer"><Github size={16}/> GITHUB</a><a href="mailto:hello@theflamproject.com"><Mail size={16}/> EMAIL</a></div><span className="copyright">© {new Date().getFullYear()} SHIVAM SARKAR · MADE WITH CURIOSITY.</span></footer>
+      <footer className="footer shell"><a className="wordmark" href="#top">SHIVAM SARKAR<span>®</span><small>THE FLAM PROJECT</small></a><div className="footer-social"><a href="https://www.instagram.com/theflamproject/" target="_blank" rel="noreferrer"><Instagram size={16}/> INSTAGRAM</a><a href="https://www.linkedin.com/in/shivamsarkar/" target="_blank" rel="noreferrer"><Linkedin size={16}/> LINKEDIN</a><a href="https://github.com/sm-sarkar/the-flam-project" target="_blank" rel="noreferrer"><Github size={16}/> GITHUB</a><a href="mailto:smsarkar2018@gmail.com"><Mail size={16}/> EMAIL</a></div><span className="copyright">© {new Date().getFullYear()} SHIVAM SARKAR · MADE WITH CURIOSITY.</span></footer>
     </main>
   );
 }
