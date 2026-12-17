@@ -1,20 +1,29 @@
+// 
+
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Shivam Sarkar — The FLAM Project",
-  description: "A digital studio exploring AI, technology, experiments and ideas. Find. Learn. Apply. Make.",
+  title: "The FLAM Project",
+  description:
+    "A digital studio exploring AI, technology, experiments and ideas. Find. Learn. Apply. Make.",
   openGraph: {
     title: "Shivam Sarkar — The FLAM Project",
     description: "Exploring AI. Building ideas. Creating what's next.",
-    type: "website"
-  }
+    type: "website",
+  },
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
